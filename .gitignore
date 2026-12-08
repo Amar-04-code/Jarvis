@@ -1,0 +1,6 @@
+*.user
+*.log
+
+.venv/
+.runtime/
+__pycache__/
